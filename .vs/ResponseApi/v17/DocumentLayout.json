@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|c:\\users\\sevilsb\\desktop\\responseapi\\responseapi\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|solutionrelative:responseapi\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|c:\\users\\sevilsb\\desktop\\responseapi\\responseapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|solutionrelative:responseapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|c:\\users\\sevilsb\\desktop\\responseapi\\responseapi\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|solutionrelative:responseapi\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|c:\\users\\sevilsb\\desktop\\responseapi\\responseapi\\helpers\\responsemodelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|solutionrelative:responseapi\\helpers\\responsemodelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|c:\\users\\sevilsb\\desktop\\responseapi\\responseapi\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|solutionrelative:responseapi\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|c:\\users\\sevilsb\\desktop\\responseapi\\responseapi\\responseapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|solutionrelative:responseapi\\responseapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|c:\\users\\sevilsb\\desktop\\responseapi\\responseapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|solutionrelative:responseapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|c:\\users\\sevilsb\\desktop\\responseapi\\responseapi\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12AAEB52-AFB9-49CA-BB62-034EBE8D7BB9}|ResponseApi\\ResponseApi.csproj|solutionrelative:responseapi\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 116,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "ResponseApi\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "ResponseApi\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvw4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T07:18:30.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResponseModelHelper.cs",
+              "DocumentMoniker": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\Helpers\\ResponseModelHelper.cs",
+              "RelativeDocumentMoniker": "ResponseApi\\Helpers\\ResponseModelHelper.cs",
+              "ToolTip": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\Helpers\\ResponseModelHelper.cs",
+              "RelativeToolTip": "ResponseApi\\Helpers\\ResponseModelHelper.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAcwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T06:36:21.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\Models\\ResponseModel.cs",
+              "RelativeDocumentMoniker": "ResponseApi\\Models\\ResponseModel.cs",
+              "ToolTip": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\Models\\ResponseModel.cs",
+              "RelativeToolTip": "ResponseApi\\Models\\ResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T06:35:16.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\Program.cs",
+              "RelativeDocumentMoniker": "ResponseApi\\Program.cs",
+              "ToolTip": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\Program.cs",
+              "RelativeToolTip": "ResponseApi\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T06:33:00.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ResponseApi",
+              "DocumentMoniker": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\ResponseApi.csproj",
+              "RelativeDocumentMoniker": "ResponseApi\\ResponseApi.csproj",
+              "ToolTip": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\ResponseApi.csproj",
+              "RelativeToolTip": "ResponseApi\\ResponseApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-30T06:46:29.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "ResponseApi\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\Controllers\\BookController.cs",
+              "RelativeToolTip": "ResponseApi\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T06:30:58.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ResponseApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ResponseApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-30T06:31:27.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "ResponseApi\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\sevilsb\\Desktop\\ResponseApi\\ResponseApi\\Models\\Book.cs",
+              "RelativeToolTip": "ResponseApi\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T06:30:08.43Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 116,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

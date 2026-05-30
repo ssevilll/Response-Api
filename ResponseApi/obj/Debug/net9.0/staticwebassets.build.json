@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "8wCiq1dIU9R8d5hSGYpJGaeDBDhjATIxkXoDMrlUt8Y=",
+  "Source": "ResponseApi",
+  "BasePath": "_content/ResponseApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
